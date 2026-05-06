@@ -1,0 +1,49 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"
+        数据驱动的登录测试
+        
+        Args:
+            test_data: 从 Excel 加载的测试数据字典
+        ","7057","test_login[test_data7]","test_scripts","2026-03-31","passed","2026-03-31","TestLoginDataDriven","test_login_data_driven","",""
+"
+        数据驱动的登录测试
+        
+        Args:
+            test_data: 从 Excel 加载的测试数据字典
+        ","7153","test_login[test_data6]","test_scripts","2026-03-31","passed","2026-03-31","TestLoginDataDriven","test_login_data_driven","",""
+"
+        数据驱动的登录测试
+        
+        Args:
+            test_data: 从 Excel 加载的测试数据字典
+        ","12371","test_login[test_data0]","test_scripts","2026-03-31","passed","2026-03-31","TestLoginDataDriven","test_login_data_driven","",""
+"
+        数据驱动的登录测试
+        
+        Args:
+            test_data: 从 Excel 加载的测试数据字典
+        ","7258","test_login[test_data5]","test_scripts","2026-03-31","passed","2026-03-31","TestLoginDataDriven","test_login_data_driven","",""
+"
+        数据驱动的登录测试
+        
+        Args:
+            test_data: 从 Excel 加载的测试数据字典
+        ","6912","test_login[test_data3]","test_scripts","2026-03-31","passed","2026-03-31","TestLoginDataDriven","test_login_data_driven","",""
+"
+        数据驱动的登录测试
+        
+        Args:
+            test_data: 从 Excel 加载的测试数据字典
+        ","7125","test_login[test_data1]","test_scripts","2026-03-31","passed","2026-03-31","TestLoginDataDriven","test_login_data_driven","",""
+"
+        数据驱动的登录测试
+        
+        Args:
+            test_data: 从 Excel 加载的测试数据字典
+        ","7001","test_login[test_data2]","test_scripts","2026-03-31","passed","2026-03-31","TestLoginDataDriven","test_login_data_driven","",""
+"
+        数据驱动的登录测试
+        
+        Args:
+            test_data: 从 Excel 加载的测试数据字典
+        ","7118","test_login[test_data4]","test_scripts","2026-03-31","passed","2026-03-31","TestLoginDataDriven","test_login_data_driven","",""

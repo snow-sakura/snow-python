@@ -1,0 +1,5 @@
+log:
+  formatter: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+  level: DEBUG
+  stream_handler_level: WARNING
+  file_handler_level: INFO

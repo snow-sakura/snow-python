@@ -1,0 +1,10 @@
+timeStamp	elapsed	label	responseCode	responseMessage	threadName	dataType	success	failureMessage	bytes	sentBytes	grpThreads	allThreads	Latency	IdleTime	Connect
+1558947135698	109	12 /Frontend/Index/login	200	OK	线程组 1-1	text	FALSE	操作持续太长时间：他花费了109毫秒，但不应该超过2毫秒。	676	586	1	1	109	0	23
+1558947135808	1271	31 /loan/loan_detail/Id/14403.html	200	OK	线程组 1-1	text	TRUE		9382	520	1	1	1271	0	0
+1558947137080	68	47 /Invest/invest	200	OK	线程组 1-1	text	TRUE		424	814	1	1	68	0	0
+1558947137150	213	"12 /Frontend/Index/login,200,OK,线程组 1-1,text,false,。,"	200	OK	线程组 1-1	text	FALSE	操作持续太长时间：他花费了213毫秒，但不应该超过2毫秒	9882	1217	1	1	47	0	0
+1558947137364	1323	31 /loan/loan_detail/Id/14402.html	200	OK	线程组 1-1	text	TRUE		"9,389"	520	1	1	1323	0	0
+1558947138688	94	47 /Invest/invest	200	OK	线程组 1-1	text	TRUE		424	814	1	1	94	0	23
+1558947138782	",208,12 /Frontend/Index/login,200,OK,线程组 1-1,text,false,操作持续太长时间：他花费了208毫秒，但不应该超过2毫秒。,9882,1217,1,1,48,0,0"		200	OK	线程组 1-1	text									
+1558947138992	",1259,31 /loan/loan_detail/Id/14387.html,200,OK,线程组 1-1,text,true,,9386,520,1,1,1258,0,0"		200	OK	线程组 1-1	text									
+1558947140251	",108,47 /Invest/invest,200,OK,线程组 1-1,text,true,,424,826,1,1,108,0,0"		200	OK	线程组 1-1	text									

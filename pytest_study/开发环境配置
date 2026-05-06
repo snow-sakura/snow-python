@@ -1,0 +1,39 @@
+## Java环境变量配置
+JAVA_HOME
+D:\DevOps\Java\Java21
+CLASSPATH
+.;%JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\lib\tools.jar
+Path
+%JAVA_HOME%\bin
+%JAVA_HOME%\jre\bin	
+
+## Maven环境变量配置
+MAVEN_HOME
+D:\DevOps\Apache\apache-maven-3.9.12
+Path
+%MAVEN_HOME%\bin
+
+## Jmeter环境变量配置
+JMETER_HOME
+D:\DevOps\Apache\apache-jmeter-5.6.3
+Path
+%JMETER_HOME%\bin
+
+## node环境变量配置
+Path
+D:\DevOps\NodeJS\node_global
+
+
+# 1. 配置淘宝镜像（加速包下载）
+npm config set registry https://registry.npmmirror.com
+# 2. 配置全局包安装路径（避免权限问题，自定义路径）
+# Windows示例
+npm config set prefix "D:\DevOps\NodeJS\node_global"
+npm config set cache "D:\DevOps\NodeJS\node_cache"
+# Linux/macOS示例
+npm config set prefix "/usr/local/nodejs/node_global"
+npm config set cache "/usr/local/nodejs/node_cache"
+# 3. 配置默认安装依赖的版本（可选）
+npm config set save-exact true
+# 4. 查看所有配置（验证）
+npm config list

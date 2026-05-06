@@ -1,0 +1,15 @@
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+
+# Pytest 缓存
+.pytest_cache/
+
+# Mac 系统文件
+.DS_Store
+
+# 日志文件
+*.log

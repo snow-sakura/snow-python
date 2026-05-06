@@ -1,0 +1,16 @@
+# WEB自动化测试依赖包
+
+# Selenium - Web 自动化核心库
+selenium>=4.0.0
+
+# pytest - 测试框架
+pytest>=7.0.0
+
+# Allure - 测试报告生成
+allure-pytest>=2.13.0
+
+# openpyxl - Excel 文件读取
+openpyxl>=3.0.0
+
+# 可选：webdriver-manager - ChromeDriver 自动管理
+# webdriver-manager>=4.0.0
