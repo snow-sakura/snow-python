@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment files (sensitive)
+.env
+.env.*
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.mimocode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test reports
+pytest_study/WEB自动化/reports/
+pytest_study/测试报告/report/
+pytest_study/测试报告/result/
+
+# Cookie/Session files
+*jd_cookie*
+*cookie*.json
+*session*.json
+
+# Logs
+*.log
